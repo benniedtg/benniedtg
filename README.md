@@ -28,7 +28,7 @@ Readers pick genres and like a few books in the Streamlit app to get recommendat
 
 ### La Liga Match Outcome Prediction
 
-A football analytics project that forecasts match outcomes from historical fixtures. I engineered **35+ time-aware features** across **7,600 matches**, compared five classifiers, and tuned XGBoost with Optuna. The tuned model achieved **0.91 ROC AUC** on a held-out test set.
+A football analytics project that forecasts match outcomes from historical fixtures. The data is collected from 20 seasons which engineered **35+ time-aware features** across **7,600 matches**, compared five classifiers, and tuned XGBoost with Optuna. The tuned model achieved **0.91 ROC AUC** on a held-out test set.
 
 ## Toolkit
 
