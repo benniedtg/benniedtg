@@ -16,35 +16,52 @@ My recent work brings together large language models, retrieval systems, and dat
 
 ### [DocIntel](https://github.com/benniedtg/docintel)
 
-A document intelligence platform that turns PDFs and scans into structured text and tables, extracts fields with source evidence, and supports hybrid search with reranking. On a 508-table RD-TableBench holdout, improved OCR and table detection raised mean TEDS from **0.469 to 0.696**. [Benchmark results](https://github.com/benniedtg/docintel/blob/main/docs/table-benchmark.md#results)
+DocIntel gives reviewers one place to search long reports, extract fields and tables from PDFs and scans, and check results on the original page. It combines layout-aware parsing with keyword and vector retrieval, then reranks search results. On **508 held-out tables**, improved OCR and table detection raised mean table similarity (TEDS) from **0.469 to 0.696** and found **46 more tables**. [Benchmark results](https://github.com/benniedtg/docintel/blob/main/docs/table-benchmark.md#results)
 
 ### [VIC GIS Crime](https://github.com/benniedtg/VIC-GIS-Crime)
 
-A geospatial analysis of **323,654 recorded drug offences across 79 Victorian local government areas** over 10 financial years. It combines offence records with ABS boundaries to map regional differences and show how the mix of recorded offences shifted around the COVID-19 lockdowns.
+A geospatial study of **323,654 recorded drug offences** across **79 Victorian local government areas** over 10 financial years. I joined Crime Statistics Agency data with ABS boundaries and built interactive Folium maps so readers can compare regions and see how the mix of recorded drug offences shifted around the COVID-19 lockdowns.
 
 ### [Stark](https://github.com/benniedtg/stark)
 
-A book recommender that uses a two-tower model and pgvector to search a catalogue of about **610,000 books**. Readers pick genres and like books in a Streamlit app to personalise their recommendations.
+Readers pick genres and like a few books in the Streamlit app to get recommendations with explanations tied to their choices. I built a two-tower model using book embeddings, served similarity search with pgvector, and evaluated retrieval over the **full catalogue of 610,814 books**, including books with no training interactions. [Ranking evaluation](https://github.com/benniedtg/stark#two-tower-hnsw-full-catalogue-retrieval)
 
 ### La Liga Match Outcome Prediction
 
-I built **35+ time-aware features from 7,600 fixtures** and compared five classifiers for predicting match outcomes. The tuned XGBoost model reached **0.91 ROC AUC** on a held-out test set.
+A football analytics project that forecasts match outcomes from historical fixtures. I engineered **35+ time-aware features** across **7,600 matches**, compared five classifiers, and tuned XGBoost with Optuna. The tuned model achieved **0.91 ROC AUC** on a held-out test set.
 
 ## Toolkit
 
-| Area | Technologies and methods |
-| --- | --- |
-| Programming languages | Python, SQL, TypeScript |
-| Infrastructure & tools | Docker, Git, FastAPI, Next.js, PostgreSQL with pgvector, Databricks, PyTorch |
-| Cloud & AI agents | Azure OpenAI, AWS SageMaker, Modal, vLLM, retrieval-augmented generation, tool calling, agent evaluation |
+### Programming & Scripting
+
+![Python](https://img.shields.io/badge/Python-356E9B?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2768A9?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-406884?style=flat&logo=postgresql&logoColor=white)
+
+### Infrastructure & Tools
+
+![Docker](https://img.shields.io/badge/Docker-166EAB?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-BE442E?style=flat&logo=git&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-167A6D?style=flat&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-333B49?style=flat&logo=nextdotjs&logoColor=white)
+![PostgreSQL + pgvector](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-35648A?style=flat&logo=postgresql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-B94129?style=flat&logo=databricks&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-B64731?style=flat&logo=pytorch&logoColor=white)
+
+### Cloud & AI Agents
+
+![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-285F90?style=flat)
+![AWS SageMaker](https://img.shields.io/badge/AWS%20SageMaker-394B61?style=flat)
+![Modal](https://img.shields.io/badge/Modal-51438B?style=flat)
+![vLLM](https://img.shields.io/badge/vLLM-574977?style=flat)
+![RAG](https://img.shields.io/badge/RAG-386477?style=flat)
+![Tool calling](https://img.shields.io/badge/Tool%20calling-35675D?style=flat)
+![Agent evaluation](https://img.shields.io/badge/Agent%20evaluation-445671?style=flat)
 
 ## How I Work
 
-1. **Define the problem.** I start with the decision or workflow the system should support and agree on what a good result looks like.
-2. **Build a baseline.** I start with a simple implementation and pick an evaluation setup that reflects how people will use it.
-3. **Investigate failures.** I inspect examples the system gets wrong and measure how each change affects accuracy, coverage, or latency.
-4. **Make it usable.** I deliver an API, dashboard, or review interface and document how to reproduce the results.
+I start by clarifying the decision or workflow the system should support and what a good result looks like. I build a simple baseline and test it on cases that reflect how people will use it. I trace failures to the step that caused them and measure how changes affect accuracy, coverage, or latency. I deliver the result through an API, dashboard, or review interface and document how to reproduce the results.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bao-dao-trong-gia-11a8a5287) · [Portfolio](https://benbao.netlify.app/)
+[daobao2307@gmail.com](mailto:daobao2307@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bao-dao-trong-gia-11a8a5287) · [Portfolio](https://benbao.netlify.app/)
